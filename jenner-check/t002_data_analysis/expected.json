@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T03:45:00Z",
+  "_captured_run_id": "r_676e94f5a77d4866ae66ef6bae3ebf04",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT Enrollment_K12_bins defined (4 ranges).",
+    "NOTE: Output dataset FRPM1516_analytic_file_temp has 20 observations and 5 variables.",
+    "NOTE: PROC PRINT completed: 20 observations printed, 1 variables",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-01_w17-team-0_project1_data_preparation.sas",
+  "source_blob_sha": "910d5cb385502e2a301d6bd918e8be26879d0917",
+  "source_commit": "80c7673193612b79faf9057cddefd00a113c94b7",
+  "notes": "Keeps the repo's PROC FORMAT bins, nodupkey duplicate check, and analytic-dataset-build DATA step unmodified. Swaps the PROC HTTP download of frpm1516-edited.xls (CDE FRPM School-Level Data, a real public CA Dept of Education dataset) for a 27-row inline DATALINES excerpt of the same real dataset (7 columns incl. the County/District/School composite key), with row 27 a deliberate repeat of row 1's key to exercise the same duplicate check the original runs against the full download."
+}
