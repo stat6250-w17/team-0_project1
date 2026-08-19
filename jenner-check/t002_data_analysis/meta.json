@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_data_analysis",
+  "source_file": "STAT6250-01_w17-team-0_project1_data_analysis_by_GG.sas",
+  "source_blob_sha": "413cd22dd84829d4187b58e87e0a8158a95be758",
+  "source_commit": "80c7673193612b79faf9057cddefd00a113c94b7",
+  "notes": "Runs all three research-question analyses (top-20 districts by mean FRPM% via PROC MEANS/SORT/PRINT; charter vs non-charter five-number summary via PROC MEANS; enrollment-vs-FRPM crosstab via PROC FREQ with the two custom formats) and the ODS-destination-picker macro unmodified. Substitutes the original %include of the sibling data-preparation file (which resolves an OS-conditional local path via %sysget(SAS_EXECFILEPATH) / ~/team-0_project1/...) with an inline copy of the same analytic-dataset build against the same 26-row real CDE FRPM excerpt used in t001."
+}

@@ -1,0 +1,35 @@
+
+  Obs  Percent_Eligible_FRPM_K12                           District_Name  Charter_School  Enrollment_K12
+-----  -------------------------  --------------------------------------  --------------  --------------
+    1                   0.846154  Los Angeles County Office of Education  N                           39
+    2                   0.334239  Los Angeles Unified                     Y                          368
+    3                   0.330526  San Juan Unified                        N                          950
+    4                    0.30812  Vacaville Unified                       N                          899
+    5                    0.59499  Oakland Unified                         N                          479
+    6                   0.590909  Los Angeles Unified                     Y                          506
+    7                   0.901639  Roseland                                N                          488
+    8                   0.842424  Los Angeles Unified                     Y                          165
+    9                   0.826996  Pajaro Valley Unified                   Y                          526
+   10                       0.75  Carpinteria Unified                     N                           24
+   11                   0.933628  Los Angeles Unified                     Y                          226
+   12                   0.332308  Sequoia Union High                      N                         2275
+   13                   0.147743  Davis Joint Unified                     N                          731
+   14                    0.56726  Fresno Unified                          N                         2639
+   15                       0.86  Pajaro Valley Unified                   Y                           50
+   16                   0.178528  Carlsbad Unified                        N                         2459
+   17                   0.800238  Washington Unified                      N                          841
+   18                   0.935065  Los Angeles Unified                     N                           77
+   19                   0.666667  Santa Clara County Office of Education  Y                           84
+   20                   0.292636  Cotati-Rohnert Park Unified             N                          516
+   21                   0.397436  San Diego Unified                       Y                          312
+   22                   0.222834  Torrance Unified                        N                          727
+   23                   0.656965  Fillmore Unified                        N                          481
+   24                   0.498282  Hesperia Unified                        N                          873
+   25                   0.250582  San Juan Unified                        Y                         1289
+   26                   0.611225  Los Angeles Unified                     Y                         2441
+   27                   0.846154  Los Angeles County Office of Education  N                           39
+
+  Obs                           District_Name  Charter_School  County_Code  District_Code  School_Code  Enrollment_K12  Percent_Eligible_FRPM_K12
+-----  --------------------------------------  --------------  -----------  -------------  -----------  --------------  -------------------------
+    1  Los Angeles County Office of Education  N               19           10199          0121947                  39                   0.846154
+

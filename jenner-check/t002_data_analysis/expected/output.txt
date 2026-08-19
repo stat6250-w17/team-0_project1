@@ -1,0 +1,73 @@
+  Research Question: What are the top twenty districts with the highest mean values of Percent Eligible FRPM for K-12?
+Rationale: This should help identify the school districts in the most need of outreach based upon child poverty levels.
+
+
+                         District_Name  Percent_Eligible_FRPM_K12
+--------------------------------------  -------------------------
+Roseland                                                 0.901639
+Los Angeles County Office of Education                   0.846154
+Pajaro Valley Unified                                    0.843498
+Washington Unified                                       0.800238
+Carpinteria Unified                                          0.75
+Los Angeles Unified                                      0.707915
+Santa Clara County Office of Education                   0.666667
+Fillmore Unified                                         0.656965
+Oakland Unified                                           0.59499
+Fresno Unified                                            0.56726
+                                                     0.5645151538
+Hesperia Unified                                         0.498282
+San Diego Unified                                        0.397436
+Sequoia Union High                                       0.332308
+Vacaville Unified                                         0.30812
+Cotati-Rohnert Park Unified                              0.292636
+San Juan Unified                                         0.290554
+Torrance Unified                                         0.222834
+Carlsbad Unified                                         0.178528
+Davis Joint Unified                                      0.147743
+
+
+Based on the above output, 9 schools have 100% of their students eligible for free/reduced-price meals under the National School Lunch Program.
+Moreover, we can see that virtually all of the top 20 schools appear to be elementary schools, suggesting increasing early childhood poverty.
+Further analysis to look for geographic patterns is clearly warrented, given such high mean percentages of early childhood poverty.
+Research Question: How does the distribution of Percent Eligible FRPM for K-12 for charter schools compare to that of non-charter schools?
+Rationale: This would help inform whether outreach based upon child poverty levels should be provided to charter schools.
+
+                                                  The MEANS Procedure
+
+                                     Analysis Variable : Percent_Eligible_FRPM_K12
+
+                           N
+       Charter_School    Obs        Minimum      Lower Quartile         Median      Upper Quartile        Maximum
+       ----------------------------------------------------------------------------------------------------------
+       N                  16      0.1477430           0.3003780      0.5327710           0.7751190      0.9350650
+       Y                  10      0.2505820           0.3974360      0.6389460           0.8424240      0.9336280
+       ----------------------------------------------------------------------------------------------------------
+
+
+Based on the above output, the distribution of percentage eligible for free/reduced-price meals under the National School Lunch Program appears to be roughly the same for Charter and Non-charter Schools.
+However, Charter schools do appear to have slighly lower childhood poverty rates, overall, given the smaller first and second quartiles.
+In addition, more analysis is needed for the group with value 'N/A', which has a significanly reduced child poverty distribution.
+             Research Question: Can Enrollment for K-12 be used to predict Percent Eligible FRPM for K-12?
+Rationale: This would help determine whether outreach based upon child poverty levels should be provided to smaller schools. E.g., if enrollment is highly correlated with FRPM rate, then only larger schools would tend to have high child poverty rates.
+
+                                                   The FREQ Procedure
+
+Table of Enrollment_K12 by Percent_Eligible_FRPM_K12
+
+Frequency
+
+Enrollment_K12 |   Q1 FRPM |   Q2 FRPM |   Q3 FRPM |   Q4 FRPM |      Total
+---------------+-----------+-----------+-----------+-----------+-----------
+Q1 Enrollment  |         0 |         1 |         3 |         3 |          7
+---------------+-----------+-----------+-----------+-----------+-----------
+Q2 Enrollment  |         1 |         4 |         0 |         1 |          6
+---------------+-----------+-----------+-----------+-----------+-----------
+Q3 Enrollment  |         3 |         0 |         1 |         0 |          4
+---------------+-----------+-----------+-----------+-----------+-----------
+Q4 Enrollment  |         5 |         3 |         1 |         0 |          9
+---------------+-----------+-----------+-----------+-----------+-----------
+Total          |         9 |         8 |         5 |         4 |         26
+
+
+Based on the above output, there's no clear inferential pattern for predicting the percentage eligible for free/reduced-price meals under the National School Lunch Program based on school enrollment since cell counts don't tend to follow trends for increasing or decreasing consistently.
+However, this is an incredibly course analysis since only quartiles are used, so a follow-up analysis using a more sensitive instrument (like beta regression) might find useful correlations.
